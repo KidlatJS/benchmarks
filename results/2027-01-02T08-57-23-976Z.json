@@ -1,0 +1,1022 @@
+{
+  "env": {
+    "date": "2027-01-02T08:57:23.976Z",
+    "node": "v22.24.0",
+    "os": "Linux 7.0.0-1024-azure (x64)",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "threads": 4,
+    "memoryGB": 16
+  },
+  "settings": {
+    "connections": 100,
+    "pipelining": 10,
+    "duration": 40,
+    "warmup": 5,
+    "rounds": 1,
+    "scenarios": [
+      "json",
+      "params",
+      "post"
+    ]
+  },
+  "versions": {
+    "node-http": "22.24.0",
+    "kidlat": "2.6.0",
+    "fastify": "5.12.7",
+    "express": "5.3.0",
+    "koa": "3.2.1",
+    "hapi": "21.4.10",
+    "hono": "4.13.13",
+    "h3": "2.0.2",
+    "polka": "0.5.2",
+    "restify": "12.0.0",
+    "0http": "5.2.0",
+    "tinyhttp": "3.0.11",
+    "hyper-express": "7.0.2",
+    "uws": "20.71.0"
+  },
+  "results": {
+    "node-http": {
+      "json": {
+        "reqPerSec": 42800,
+        "latencyAvg": 22.85,
+        "latencyP99": 42,
+        "throughputMBs": 8.407910165786744,
+        "totalRequests": 1711925,
+        "cpuPerReqMicros": 23.469926544679236,
+        "rssMB": 101.68359375,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 42864,
+        "latencyAvg": 22.83,
+        "latencyP99": 38,
+        "throughputMBs": 8.134814453125,
+        "totalRequests": 1714527,
+        "cpuPerReqMicros": 23.403289070396674,
+        "rssMB": 106.56640625,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 18445.91,
+        "latencyAvg": 53.69,
+        "latencyP99": 78,
+        "throughputMBs": 9.3396484375,
+        "totalRequests": 737761,
+        "cpuPerReqMicros": 54.89389653288802,
+        "rssMB": 105.26953125,
+        "errors": 0
+      }
+    },
+    "kidlat": {
+      "json": {
+        "reqPerSec": 102324.8,
+        "latencyAvg": 9.34,
+        "latencyP99": 17,
+        "throughputMBs": 19.22392578125,
+        "totalRequests": 4092710,
+        "cpuPerReqMicros": 9.462312990659001,
+        "rssMB": 62.77734375,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 100411.2,
+        "latencyAvg": 9.39,
+        "latencyP99": 14,
+        "throughputMBs": 18.289453134536743,
+        "totalRequests": 4016690,
+        "cpuPerReqMicros": 9.489060893422195,
+        "rssMB": 63.28515625,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 108041.6,
+        "latencyAvg": 8.72,
+        "latencyP99": 15,
+        "throughputMBs": 53.7859375,
+        "totalRequests": 4321735,
+        "cpuPerReqMicros": 9.08404888314531,
+        "rssMB": 68.19921875,
+        "errors": 0
+      }
+    },
+    "fastify": {
+      "json": {
+        "reqPerSec": 43930.4,
+        "latencyAvg": 22.26,
+        "latencyP99": 38,
+        "throughputMBs": 7.876513671875,
+        "totalRequests": 1757229,
+        "cpuPerReqMicros": 22.892125613679266,
+        "rssMB": 107.65625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 43363.2,
+        "latencyAvg": 22.55,
+        "latencyP99": 37,
+        "throughputMBs": 7.52626953125,
+        "totalRequests": 1734500,
+        "cpuPerReqMicros": 23.15518420294033,
+        "rssMB": 112.37109375,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 17228.2,
+        "latencyAvg": 57.52,
+        "latencyP99": 94,
+        "throughputMBs": 8.42802734375,
+        "totalRequests": 689081,
+        "cpuPerReqMicros": 58.8007099310531,
+        "rssMB": 110.265625,
+        "errors": 0
+      }
+    },
+    "express": {
+      "json": {
+        "reqPerSec": 11006.6,
+        "latencyAvg": 90.29,
+        "latencyP99": 134,
+        "throughputMBs": 1.9627685546875,
+        "totalRequests": 440238,
+        "cpuPerReqMicros": 102.45421567424893,
+        "rssMB": 162.56640625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 10798,
+        "latencyAvg": 92,
+        "latencyP99": 126,
+        "throughputMBs": 1.863720703125,
+        "totalRequests": 431888,
+        "cpuPerReqMicros": 103.84922711443707,
+        "rssMB": 162.4921875,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 5983.9,
+        "latencyAvg": 166.31,
+        "latencyP99": 210,
+        "throughputMBs": 2.921826171875,
+        "totalRequests": 239349,
+        "cpuPerReqMicros": 183.33739852683738,
+        "rssMB": 162.48828125,
+        "errors": 0
+      }
+    },
+    "koa": {
+      "json": {
+        "reqPerSec": 30700.4,
+        "latencyAvg": 32.06,
+        "latencyP99": 58,
+        "throughputMBs": 5.47490234375,
+        "totalRequests": 1227988,
+        "cpuPerReqMicros": 32.793666550487465,
+        "rssMB": 114.8984375,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 29845.6,
+        "latencyAvg": 32.99,
+        "latencyP99": 63,
+        "throughputMBs": 5.1521484375,
+        "totalRequests": 1193838,
+        "cpuPerReqMicros": 33.6607521288483,
+        "rssMB": 124.9453125,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 11097.6,
+        "latencyAvg": 89.52,
+        "latencyP99": 123,
+        "throughputMBs": 5.41875,
+        "totalRequests": 443865,
+        "cpuPerReqMicros": 91.49623421535827,
+        "rssMB": 121.14453125,
+        "errors": 0
+      }
+    },
+    "hapi": {
+      "json": {
+        "reqPerSec": 30686.8,
+        "latencyAvg": 32.08,
+        "latencyP99": 61,
+        "throughputMBs": 6.848046875,
+        "totalRequests": 1227498,
+        "cpuPerReqMicros": 32.9847535393133,
+        "rssMB": 126.6640625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 29971.2,
+        "latencyAvg": 32.86,
+        "latencyP99": 62,
+        "throughputMBs": 6.51689453125,
+        "totalRequests": 1198847,
+        "cpuPerReqMicros": 33.68456692138363,
+        "rssMB": 134.15625,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 9184.9,
+        "latencyAvg": 108.25,
+        "latencyP99": 147,
+        "throughputMBs": 4.7034423828125,
+        "totalRequests": 367377,
+        "cpuPerReqMicros": 109.94150695334766,
+        "rssMB": 134.5546875,
+        "errors": 0
+      }
+    },
+    "hono": {
+      "json": {
+        "reqPerSec": 42532,
+        "latencyAvg": 23,
+        "latencyP99": 40,
+        "throughputMBs": 6.97666015625,
+        "totalRequests": 1701301,
+        "cpuPerReqMicros": 23.646451157085078,
+        "rssMB": 103.140625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 41348,
+        "latencyAvg": 23.68,
+        "latencyP99": 43,
+        "throughputMBs": 6.5455078125,
+        "totalRequests": 1653908,
+        "cpuPerReqMicros": 24.270141386340715,
+        "rssMB": 107.96875,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 16375.2,
+        "latencyAvg": 60.54,
+        "latencyP99": 93,
+        "throughputMBs": 7.7611328125,
+        "totalRequests": 654971,
+        "cpuPerReqMicros": 61.87547540272775,
+        "rssMB": 103.08203125,
+        "errors": 0
+      }
+    },
+    "h3": {
+      "json": {
+        "reqPerSec": 42811.2,
+        "latencyAvg": 22.84,
+        "latencyP99": 42,
+        "throughputMBs": 7.512109375,
+        "totalRequests": 1712395,
+        "cpuPerReqMicros": 23.486912774213895,
+        "rssMB": 106.9765625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 40503.2,
+        "latencyAvg": 24.18,
+        "latencyP99": 43,
+        "throughputMBs": 6.875390625,
+        "totalRequests": 1620091,
+        "cpuPerReqMicros": 24.760543697854008,
+        "rssMB": 110.828125,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 16980.8,
+        "latencyAvg": 58.36,
+        "latencyP99": 87,
+        "throughputMBs": 8.24228515625,
+        "totalRequests": 679212,
+        "cpuPerReqMicros": 59.64832629576627,
+        "rssMB": 108.6171875,
+        "errors": 0
+      }
+    },
+    "polka": {
+      "json": {
+        "reqPerSec": 44456,
+        "latencyAvg": 22,
+        "latencyP99": 38,
+        "throughputMBs": 7.928173828125,
+        "totalRequests": 1778181,
+        "cpuPerReqMicros": 22.615037501806622,
+        "rssMB": 101.28515625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 41625,
+        "latencyAvg": 23.54,
+        "latencyP99": 45,
+        "throughputMBs": 7.18466796875,
+        "totalRequests": 1664913,
+        "cpuPerReqMicros": 24.09893549993303,
+        "rssMB": 106.65234375,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 15101.5,
+        "latencyAvg": 65.68,
+        "latencyP99": 97,
+        "throughputMBs": 7.373779296875,
+        "totalRequests": 604038,
+        "cpuPerReqMicros": 67.24897440227271,
+        "rssMB": 99.4921875,
+        "errors": 0
+      }
+    },
+    "restify": {
+      "json": {
+        "reqPerSec": 32701.8,
+        "latencyAvg": 30.08,
+        "latencyP99": 58,
+        "throughputMBs": 5.8939208984375,
+        "totalRequests": 1308005,
+        "cpuPerReqMicros": 30.799398320342814,
+        "rssMB": 112.3125,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 32279.8,
+        "latencyAvg": 30.47,
+        "latencyP99": 59,
+        "throughputMBs": 5.6337890625,
+        "totalRequests": 1291171,
+        "cpuPerReqMicros": 31.13487833912007,
+        "rssMB": 123.1875,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 12247.4,
+        "latencyAvg": 81.05,
+        "latencyP99": 119,
+        "throughputMBs": 6.00302734375,
+        "totalRequests": 489838,
+        "cpuPerReqMicros": 82.7884545502799,
+        "rssMB": 110.8984375,
+        "errors": 0
+      }
+    },
+    "0http": {
+      "json": {
+        "reqPerSec": 52546.4,
+        "latencyAvg": 18.54,
+        "latencyP99": 32,
+        "throughputMBs": 9.370312509536744,
+        "totalRequests": 2101845,
+        "cpuPerReqMicros": 19.379300566882904,
+        "rssMB": 102.140625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 49674.6,
+        "latencyAvg": 19.63,
+        "latencyP99": 36,
+        "throughputMBs": 8.57431640625,
+        "totalRequests": 1986953,
+        "cpuPerReqMicros": 20.507052255388025,
+        "rssMB": 105.734375,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 21565.6,
+        "latencyAvg": 45.85,
+        "latencyP99": 90,
+        "throughputMBs": 10.530078125,
+        "totalRequests": 862656,
+        "cpuPerReqMicros": 47.61093066065732,
+        "rssMB": 109.84375,
+        "errors": 0
+      }
+    },
+    "tinyhttp": {
+      "json": {
+        "reqPerSec": 23400.4,
+        "latencyAvg": 42.22,
+        "latencyP99": 87,
+        "throughputMBs": 3.94990234375,
+        "totalRequests": 935994,
+        "cpuPerReqMicros": 57.987998854693515,
+        "rssMB": 170.671875,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 22989.6,
+        "latencyAvg": 42.98,
+        "latencyP99": 83,
+        "throughputMBs": 3.748974609375,
+        "totalRequests": 919587,
+        "cpuPerReqMicros": 58.74468973571832,
+        "rssMB": 175.73046875,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 11958.2,
+        "latencyAvg": 83.07,
+        "latencyP99": 114,
+        "throughputMBs": 6.67099609375,
+        "totalRequests": 478299,
+        "cpuPerReqMicros": 102.19908885446134,
+        "rssMB": 178.0625,
+        "errors": 0
+      }
+    },
+    "hyper-express": {
+      "json": {
+        "reqPerSec": 104107.2,
+        "latencyAvg": 9.19,
+        "latencyP99": 17,
+        "throughputMBs": 13.899609375,
+        "totalRequests": 4164196,
+        "cpuPerReqMicros": 9.772026340739005,
+        "rssMB": 70.359375,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 100710.4,
+        "latencyAvg": 9.31,
+        "latencyP99": 16,
+        "throughputMBs": 12.8697265625,
+        "totalRequests": 4028347,
+        "cpuPerReqMicros": 10.092644700171062,
+        "rssMB": 78.50390625,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 45482.4,
+        "latencyAvg": 21.45,
+        "latencyP99": 35,
+        "throughputMBs": 20.16953125,
+        "totalRequests": 1819353,
+        "cpuPerReqMicros": 22.38403157606028,
+        "rssMB": 99.13671875,
+        "errors": 0
+      }
+    },
+    "uws": {
+      "json": {
+        "reqPerSec": 100990.8,
+        "latencyAvg": 9.39,
+        "latencyP99": 15,
+        "throughputMBs": 15.1203125,
+        "totalRequests": 4039690,
+        "cpuPerReqMicros": 8.98951429441368,
+        "rssMB": 57.015625,
+        "errors": 0
+      },
+      "params": {
+        "reqPerSec": 108867.2,
+        "latencyAvg": 8.76,
+        "latencyP99": 14,
+        "throughputMBs": 15.678515625,
+        "totalRequests": 4354740,
+        "cpuPerReqMicros": 8.623021581081764,
+        "rssMB": 57.265625,
+        "errors": 0
+      },
+      "post": {
+        "reqPerSec": 89491.2,
+        "latencyAvg": 10.58,
+        "latencyP99": 20,
+        "throughputMBs": 41.13984375,
+        "totalRequests": 3579845,
+        "cpuPerReqMicros": 11.427670192424532,
+        "rssMB": 67.1796875,
+        "errors": 0
+      }
+    }
+  },
+  "runs": {
+    "node-http": {
+      "json": [
+        {
+          "reqPerSec": 42800,
+          "latencyAvg": 22.85,
+          "latencyP99": 42,
+          "throughputMBs": 8.407910165786744,
+          "totalRequests": 1711925,
+          "cpuPerReqMicros": 23.469926544679236,
+          "rssMB": 101.68359375,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 42864,
+          "latencyAvg": 22.83,
+          "latencyP99": 38,
+          "throughputMBs": 8.134814453125,
+          "totalRequests": 1714527,
+          "cpuPerReqMicros": 23.403289070396674,
+          "rssMB": 106.56640625,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 18445.91,
+          "latencyAvg": 53.69,
+          "latencyP99": 78,
+          "throughputMBs": 9.3396484375,
+          "totalRequests": 737761,
+          "cpuPerReqMicros": 54.89389653288802,
+          "rssMB": 105.26953125,
+          "errors": 0
+        }
+      ]
+    },
+    "kidlat": {
+      "json": [
+        {
+          "reqPerSec": 102324.8,
+          "latencyAvg": 9.34,
+          "latencyP99": 17,
+          "throughputMBs": 19.22392578125,
+          "totalRequests": 4092710,
+          "cpuPerReqMicros": 9.462312990659001,
+          "rssMB": 62.77734375,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 100411.2,
+          "latencyAvg": 9.39,
+          "latencyP99": 14,
+          "throughputMBs": 18.289453134536743,
+          "totalRequests": 4016690,
+          "cpuPerReqMicros": 9.489060893422195,
+          "rssMB": 63.28515625,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 108041.6,
+          "latencyAvg": 8.72,
+          "latencyP99": 15,
+          "throughputMBs": 53.7859375,
+          "totalRequests": 4321735,
+          "cpuPerReqMicros": 9.08404888314531,
+          "rssMB": 68.19921875,
+          "errors": 0
+        }
+      ]
+    },
+    "fastify": {
+      "json": [
+        {
+          "reqPerSec": 43930.4,
+          "latencyAvg": 22.26,
+          "latencyP99": 38,
+          "throughputMBs": 7.876513671875,
+          "totalRequests": 1757229,
+          "cpuPerReqMicros": 22.892125613679266,
+          "rssMB": 107.65625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 43363.2,
+          "latencyAvg": 22.55,
+          "latencyP99": 37,
+          "throughputMBs": 7.52626953125,
+          "totalRequests": 1734500,
+          "cpuPerReqMicros": 23.15518420294033,
+          "rssMB": 112.37109375,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 17228.2,
+          "latencyAvg": 57.52,
+          "latencyP99": 94,
+          "throughputMBs": 8.42802734375,
+          "totalRequests": 689081,
+          "cpuPerReqMicros": 58.8007099310531,
+          "rssMB": 110.265625,
+          "errors": 0
+        }
+      ]
+    },
+    "express": {
+      "json": [
+        {
+          "reqPerSec": 11006.6,
+          "latencyAvg": 90.29,
+          "latencyP99": 134,
+          "throughputMBs": 1.9627685546875,
+          "totalRequests": 440238,
+          "cpuPerReqMicros": 102.45421567424893,
+          "rssMB": 162.56640625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 10798,
+          "latencyAvg": 92,
+          "latencyP99": 126,
+          "throughputMBs": 1.863720703125,
+          "totalRequests": 431888,
+          "cpuPerReqMicros": 103.84922711443707,
+          "rssMB": 162.4921875,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 5983.9,
+          "latencyAvg": 166.31,
+          "latencyP99": 210,
+          "throughputMBs": 2.921826171875,
+          "totalRequests": 239349,
+          "cpuPerReqMicros": 183.33739852683738,
+          "rssMB": 162.48828125,
+          "errors": 0
+        }
+      ]
+    },
+    "koa": {
+      "json": [
+        {
+          "reqPerSec": 30700.4,
+          "latencyAvg": 32.06,
+          "latencyP99": 58,
+          "throughputMBs": 5.47490234375,
+          "totalRequests": 1227988,
+          "cpuPerReqMicros": 32.793666550487465,
+          "rssMB": 114.8984375,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 29845.6,
+          "latencyAvg": 32.99,
+          "latencyP99": 63,
+          "throughputMBs": 5.1521484375,
+          "totalRequests": 1193838,
+          "cpuPerReqMicros": 33.6607521288483,
+          "rssMB": 124.9453125,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 11097.6,
+          "latencyAvg": 89.52,
+          "latencyP99": 123,
+          "throughputMBs": 5.41875,
+          "totalRequests": 443865,
+          "cpuPerReqMicros": 91.49623421535827,
+          "rssMB": 121.14453125,
+          "errors": 0
+        }
+      ]
+    },
+    "hapi": {
+      "json": [
+        {
+          "reqPerSec": 30686.8,
+          "latencyAvg": 32.08,
+          "latencyP99": 61,
+          "throughputMBs": 6.848046875,
+          "totalRequests": 1227498,
+          "cpuPerReqMicros": 32.9847535393133,
+          "rssMB": 126.6640625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 29971.2,
+          "latencyAvg": 32.86,
+          "latencyP99": 62,
+          "throughputMBs": 6.51689453125,
+          "totalRequests": 1198847,
+          "cpuPerReqMicros": 33.68456692138363,
+          "rssMB": 134.15625,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 9184.9,
+          "latencyAvg": 108.25,
+          "latencyP99": 147,
+          "throughputMBs": 4.7034423828125,
+          "totalRequests": 367377,
+          "cpuPerReqMicros": 109.94150695334766,
+          "rssMB": 134.5546875,
+          "errors": 0
+        }
+      ]
+    },
+    "hono": {
+      "json": [
+        {
+          "reqPerSec": 42532,
+          "latencyAvg": 23,
+          "latencyP99": 40,
+          "throughputMBs": 6.97666015625,
+          "totalRequests": 1701301,
+          "cpuPerReqMicros": 23.646451157085078,
+          "rssMB": 103.140625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 41348,
+          "latencyAvg": 23.68,
+          "latencyP99": 43,
+          "throughputMBs": 6.5455078125,
+          "totalRequests": 1653908,
+          "cpuPerReqMicros": 24.270141386340715,
+          "rssMB": 107.96875,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 16375.2,
+          "latencyAvg": 60.54,
+          "latencyP99": 93,
+          "throughputMBs": 7.7611328125,
+          "totalRequests": 654971,
+          "cpuPerReqMicros": 61.87547540272775,
+          "rssMB": 103.08203125,
+          "errors": 0
+        }
+      ]
+    },
+    "h3": {
+      "json": [
+        {
+          "reqPerSec": 42811.2,
+          "latencyAvg": 22.84,
+          "latencyP99": 42,
+          "throughputMBs": 7.512109375,
+          "totalRequests": 1712395,
+          "cpuPerReqMicros": 23.486912774213895,
+          "rssMB": 106.9765625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 40503.2,
+          "latencyAvg": 24.18,
+          "latencyP99": 43,
+          "throughputMBs": 6.875390625,
+          "totalRequests": 1620091,
+          "cpuPerReqMicros": 24.760543697854008,
+          "rssMB": 110.828125,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 16980.8,
+          "latencyAvg": 58.36,
+          "latencyP99": 87,
+          "throughputMBs": 8.24228515625,
+          "totalRequests": 679212,
+          "cpuPerReqMicros": 59.64832629576627,
+          "rssMB": 108.6171875,
+          "errors": 0
+        }
+      ]
+    },
+    "polka": {
+      "json": [
+        {
+          "reqPerSec": 44456,
+          "latencyAvg": 22,
+          "latencyP99": 38,
+          "throughputMBs": 7.928173828125,
+          "totalRequests": 1778181,
+          "cpuPerReqMicros": 22.615037501806622,
+          "rssMB": 101.28515625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 41625,
+          "latencyAvg": 23.54,
+          "latencyP99": 45,
+          "throughputMBs": 7.18466796875,
+          "totalRequests": 1664913,
+          "cpuPerReqMicros": 24.09893549993303,
+          "rssMB": 106.65234375,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 15101.5,
+          "latencyAvg": 65.68,
+          "latencyP99": 97,
+          "throughputMBs": 7.373779296875,
+          "totalRequests": 604038,
+          "cpuPerReqMicros": 67.24897440227271,
+          "rssMB": 99.4921875,
+          "errors": 0
+        }
+      ]
+    },
+    "restify": {
+      "json": [
+        {
+          "reqPerSec": 32701.8,
+          "latencyAvg": 30.08,
+          "latencyP99": 58,
+          "throughputMBs": 5.8939208984375,
+          "totalRequests": 1308005,
+          "cpuPerReqMicros": 30.799398320342814,
+          "rssMB": 112.3125,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 32279.8,
+          "latencyAvg": 30.47,
+          "latencyP99": 59,
+          "throughputMBs": 5.6337890625,
+          "totalRequests": 1291171,
+          "cpuPerReqMicros": 31.13487833912007,
+          "rssMB": 123.1875,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 12247.4,
+          "latencyAvg": 81.05,
+          "latencyP99": 119,
+          "throughputMBs": 6.00302734375,
+          "totalRequests": 489838,
+          "cpuPerReqMicros": 82.7884545502799,
+          "rssMB": 110.8984375,
+          "errors": 0
+        }
+      ]
+    },
+    "0http": {
+      "json": [
+        {
+          "reqPerSec": 52546.4,
+          "latencyAvg": 18.54,
+          "latencyP99": 32,
+          "throughputMBs": 9.370312509536744,
+          "totalRequests": 2101845,
+          "cpuPerReqMicros": 19.379300566882904,
+          "rssMB": 102.140625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 49674.6,
+          "latencyAvg": 19.63,
+          "latencyP99": 36,
+          "throughputMBs": 8.57431640625,
+          "totalRequests": 1986953,
+          "cpuPerReqMicros": 20.507052255388025,
+          "rssMB": 105.734375,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 21565.6,
+          "latencyAvg": 45.85,
+          "latencyP99": 90,
+          "throughputMBs": 10.530078125,
+          "totalRequests": 862656,
+          "cpuPerReqMicros": 47.61093066065732,
+          "rssMB": 109.84375,
+          "errors": 0
+        }
+      ]
+    },
+    "tinyhttp": {
+      "json": [
+        {
+          "reqPerSec": 23400.4,
+          "latencyAvg": 42.22,
+          "latencyP99": 87,
+          "throughputMBs": 3.94990234375,
+          "totalRequests": 935994,
+          "cpuPerReqMicros": 57.987998854693515,
+          "rssMB": 170.671875,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 22989.6,
+          "latencyAvg": 42.98,
+          "latencyP99": 83,
+          "throughputMBs": 3.748974609375,
+          "totalRequests": 919587,
+          "cpuPerReqMicros": 58.74468973571832,
+          "rssMB": 175.73046875,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 11958.2,
+          "latencyAvg": 83.07,
+          "latencyP99": 114,
+          "throughputMBs": 6.67099609375,
+          "totalRequests": 478299,
+          "cpuPerReqMicros": 102.19908885446134,
+          "rssMB": 178.0625,
+          "errors": 0
+        }
+      ]
+    },
+    "hyper-express": {
+      "json": [
+        {
+          "reqPerSec": 104107.2,
+          "latencyAvg": 9.19,
+          "latencyP99": 17,
+          "throughputMBs": 13.899609375,
+          "totalRequests": 4164196,
+          "cpuPerReqMicros": 9.772026340739005,
+          "rssMB": 70.359375,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 100710.4,
+          "latencyAvg": 9.31,
+          "latencyP99": 16,
+          "throughputMBs": 12.8697265625,
+          "totalRequests": 4028347,
+          "cpuPerReqMicros": 10.092644700171062,
+          "rssMB": 78.50390625,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 45482.4,
+          "latencyAvg": 21.45,
+          "latencyP99": 35,
+          "throughputMBs": 20.16953125,
+          "totalRequests": 1819353,
+          "cpuPerReqMicros": 22.38403157606028,
+          "rssMB": 99.13671875,
+          "errors": 0
+        }
+      ]
+    },
+    "uws": {
+      "json": [
+        {
+          "reqPerSec": 100990.8,
+          "latencyAvg": 9.39,
+          "latencyP99": 15,
+          "throughputMBs": 15.1203125,
+          "totalRequests": 4039690,
+          "cpuPerReqMicros": 8.98951429441368,
+          "rssMB": 57.015625,
+          "errors": 0
+        }
+      ],
+      "params": [
+        {
+          "reqPerSec": 108867.2,
+          "latencyAvg": 8.76,
+          "latencyP99": 14,
+          "throughputMBs": 15.678515625,
+          "totalRequests": 4354740,
+          "cpuPerReqMicros": 8.623021581081764,
+          "rssMB": 57.265625,
+          "errors": 0
+        }
+      ],
+      "post": [
+        {
+          "reqPerSec": 89491.2,
+          "latencyAvg": 10.58,
+          "latencyP99": 20,
+          "throughputMBs": 41.13984375,
+          "totalRequests": 3579845,
+          "cpuPerReqMicros": 11.427670192424532,
+          "rssMB": 67.1796875,
+          "errors": 0
+        }
+      ]
+    }
+  }
+}
